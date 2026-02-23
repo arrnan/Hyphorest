@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "skills": {
+    "design": {
+      "source": "SubframeApp/subframe",
+      "sourceType": "github",
+      "computedHash": "62c1ec68d89ddf7a9bf4d3a09771b03b2c1410af783ccd18713e4439c276d248"
+    },
+    "develop": {
+      "source": "SubframeApp/subframe",
+      "sourceType": "github",
+      "computedHash": "823cbd0c7b6cf1b713b056ae58fc558283f775a1f354a4b831a6305e497991c5"
+    },
+    "setup": {
+      "source": "SubframeApp/subframe",
+      "sourceType": "github",
+      "computedHash": "cb83754c1ab8c0fad199d173824a7fc851cd4e7d2a914d46bc2cbf6ad56b207e"
+    }
+  }
+}
